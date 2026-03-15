@@ -1,0 +1,47 @@
+{
+  "name": "Factory Ops Dashboard",
+  "slug": "factory-ops-dashboard-check-0315c",
+  "vision": "Premium dark B2B analytics dashboard for an AI build factory. Apple meets Linear meets Vercel.",
+  "stories": [
+    {
+      "id": 1,
+      "title": "KPI Strip",
+      "description": "Top-row metric cards for builds, success rate, build time, cost, and tokens."
+    },
+    {
+      "id": 2,
+      "title": "Build Pipeline Timeline",
+      "description": "Visual timeline for build stages from plan to deploy."
+    },
+    {
+      "id": 3,
+      "title": "Cost and Token Chart",
+      "description": "Dark-themed analytics chart for cost and token usage over time."
+    },
+    {
+      "id": 4,
+      "title": "Deployment Health",
+      "description": "Status cards or grid showing deployment health indicators."
+    },
+    {
+      "id": 5,
+      "title": "Activity Feed",
+      "description": "Chronological feed of recent build and deployment events."
+    },
+    {
+      "id": 6,
+      "title": "Command Bar",
+      "description": "cmdk-style command palette triggered by keyboard shortcut."
+    },
+    {
+      "id": 7,
+      "title": "Responsive Layout and Motion",
+      "description": "Polished responsive layout with premium motion and transitions."
+    },
+    {
+      "id": 8,
+      "title": "Dark Theme System",
+      "description": "Reusable design tokens, typography, spacing, and visual rules."
+    }
+  ]
+}
